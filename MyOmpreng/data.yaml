@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 26
+names: ['Anggur', 'Ayam', 'Daging', 'Edamame', 'Ikan', 'Jagung', 'Jeruk', 'Kacang-kacangan', 'Kelengkeng', 'Kentang', 'Kiwi', 'Melon', 'Mie', 'Nasi', 'Pepaya', 'Pisang', 'Rambutan', 'Roti', 'Salak', 'Sayur', 'Semangka', 'Strawberry', 'Susu', 'Tahu', 'Telur', 'Tempe']
+
+roboflow:
+  workspace: ibnu-khija-aqk9l
+  project: myompreng
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ibnu-khija-aqk9l/myompreng/dataset/1
