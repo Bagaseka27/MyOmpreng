@@ -17,6 +17,7 @@
             android:layout_height="wrap_content"
             android:text="Hasil Deteksi &amp; Analisis Gizi"
             android:textColor="#0F172A"
+            android:layout_marginTop="80dp"
             android:textSize="20sp"
             android:textStyle="bold" />
 

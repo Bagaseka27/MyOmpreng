@@ -1,6 +1,7 @@
 from ultralytics import YOLO 
  
-model = YOLO("C:/Users/LENOVO/runs/detect/train/weights/best.pt") 
+model = YOLO("runs/detect/train-2/weights/best.pt")
+#model = YOLO("C:/Users/LENOVO/runs/detect/train/weights/best.pt")
  
 results = model.predict( 
    source="MyOmpreng/test/images", 
