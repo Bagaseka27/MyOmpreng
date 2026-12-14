@@ -8,6 +8,6 @@ names: ['Anggur', 'Ayam', 'Daging', 'Edamame', 'Ikan', 'Jagung', 'Jeruk', 'Kacan
 roboflow:
   workspace: ibnu-khija-aqk9l
   project: myompreng
-  version: 1
+  version: 2
   license: CC BY 4.0
-  url: https://universe.roboflow.com/ibnu-khija-aqk9l/myompreng/dataset/1
+  url: https://universe.roboflow.com/ibnu-khija-aqk9l/myompreng/dataset/2

@@ -1,8 +1,8 @@
 
-MyOmpreng - v1 2026-12-12 12:07pm
+MyOmpreng - v2 2026-12-14 11:09am
 ==============================
 
-This dataset was exported via roboflow.com on December 12, 2026 at 5:10 AM GMT
+This dataset was exported via roboflow.com on December 14, 2026 at 4:09 AM GMT
 
 Roboflow is an end-to-end computer vision platform that helps you
 * collaborate with your team on computer vision projects
@@ -17,7 +17,7 @@ visit https://github.com/roboflow/notebooks
 
 To find over 100k other datasets and pre-trained models, visit https://universe.roboflow.com
 
-The dataset includes 104 images.
+The dataset includes 163 images.
 MyOmpreng are annotated in YOLOv11 format.
 
 The following pre-processing was applied to each image:
